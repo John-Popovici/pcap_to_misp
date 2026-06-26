@@ -1,0 +1,10 @@
+[project]
+name = "pcap_to_misp"
+version = "0.1.0"
+description = "A simple tool to send PCAP info to MISP events."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "pymisp>=2.5.34.1",
+    "scapy>=2.7.0",
+]
